@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://englisheasy.co.kr/sitemap.xml
 Sitemap: https://englisheasy.co.kr/sitemap-areas.xml
+#DaumWebMasterTool:464b4dae2d9994bff38b1bb547aeb1a54215cf1798772d7b5809185368f73aac:NL+/hHI9BCi+CkEzk7qTug==
