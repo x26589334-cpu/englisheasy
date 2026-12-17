@@ -49,7 +49,7 @@ header{
   background:var(--ink); color:#fff; font-size:13.5px; font-weight:600; line-height:1.2;
   padding:9px 20px; border:none; letter-spacing:0.02em;
 }
-.nav-cta-num{font-family:'JetBrains Mono', monospace; font-size:11px; font-weight:500; color:var(--gold-light); letter-spacing:0;}
+.nav-cta-num{font-family:'JetBrains Mono',Pretendard,sans-serif; font-size:11px; font-weight:500; color:var(--gold-light); letter-spacing:0;}
 .nav-cta:hover{background:var(--ink-2);}
 
 .mobile-cta-bar{
@@ -88,13 +88,13 @@ section{padding:72px 0;}
 
 .course-grid{display:grid; grid-template-columns:repeat(2, 1fr); gap:20px;}
 .course-card{background:var(--paper-2); border:1px solid var(--line); padding:28px 26px;}
-.course-tag{font-size:11.5px; font-weight:700; color:var(--gold); letter-spacing:0.06em; font-family:'JetBrains Mono', monospace; margin-bottom:12px;}
+.course-tag{font-size:11.5px; font-weight:700; color:var(--gold); letter-spacing:0.06em; font-family:'JetBrains Mono',Pretendard,sans-serif; margin-bottom:12px;}
 .course-card h3{font-size:17px; margin-bottom:10px; color:var(--ink);}
 .course-card p{font-size:13.5px; color:var(--slate); line-height:1.7;}
 
 .faq-item{border-bottom:1px solid var(--line);}
 .faq-q{display:flex; justify-content:space-between; align-items:center; padding:22px 4px; cursor:pointer; font-size:15.5px; font-weight:600; color:var(--ink);}
-.faq-q .plus{font-family:'JetBrains Mono', monospace; color:var(--gold); font-size:18px; transition:transform .2s ease;}
+.faq-q .plus{font-family:'JetBrains Mono',Pretendard,sans-serif; color:var(--gold); font-size:18px; transition:transform .2s ease;}
 .faq-item.open .plus{transform:rotate(45deg);}
 .faq-a{max-height:0; overflow:hidden; transition:max-height .3s ease;}
 .faq-item.open .faq-a{max-height:260px;}
